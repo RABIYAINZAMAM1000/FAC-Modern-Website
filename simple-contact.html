@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - BuildPro Construction</title>
+    <meta name="description" content="Contact BuildPro Construction for your construction project. Get a free quote and consultation today.">
+    <link rel="stylesheet" href="simple-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <h2>BuildPro</h2>
+                </div>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="simple-index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="simple-about.html" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="simple-services.html" class="nav-link">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="simple-projects.html" class="nav-link">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="simple-contact.html" class="nav-link active">Contact</a>
+                    </li>
+                </ul>
+                
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Contact Us</h1>
+                <p class="page-subtitle">Get in touch for your construction project</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Form -->
+                    <div class="contact-form-container">
+                        <h2 class="form-title">Get a Free Quote</h2>
+                        <p class="form-subtitle">Tell us about your project and we'll get back to you within 24 hours</p>
+                        
+                        <form class="contact-form" id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name *</label>
+                                <input type="text" id="name" name="name" class="form-input" required>
+                                <span class="error-message" id="name-error"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input type="email" id="email" name="email" class="form-input" required>
+                                <span class="error-message" id="email-error"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="form-input">
+                                <span class="error-message" id="phone-error"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="project-type" class="form-label">Project Type</label>
+                                <select id="project-type" name="project-type" class="form-select">
+                                    <option value="">Select a project type</option>
+                                    <option value="residential">Residential Construction</option>
+                                    <option value="commercial">Commercial Construction</option>
+                                    <option value="renovation">Renovation/Remodeling</option>
+                                    <option value="roofing">Roofing</option>
+                                    <option value="electrical">Electrical</option>
+                                    <option value="plumbing">Plumbing</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" class="form-label">Project Description *</label>
+                                <textarea id="message" name="message" class="form-textarea" rows="5" placeholder="Please describe your project in detail..." required></textarea>
+                                <span class="error-message" id="message-error"></span>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-loading" style="display: none;">
+                                    <i class="fas fa-spinner fa-spin"></i> Sending...
+                                </span>
+                            </button>
+                            
+                            <div class="success-message" id="success-message" style="display: none;">
+                                <i class="fas fa-check-circle"></i>
+                                <p>Thank you! Your message has been sent successfully. We'll get back to you within 24 hours.</p>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <!-- Contact Information -->
+                    <div class="contact-info-container">
+                        <h2 class="info-title">Get in Touch</h2>
+                        <p class="info-subtitle">Ready to start your construction project? Contact us today!</p>
+                        
+                        <div class="contact-info-list">
+                            <div class="contact-info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="info-content">
+                                    <h3 class="info-heading">Office Location</h3>
+                                    <p class="info-text">123 Construction Avenue<br>Building City, State 12345</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="info-content">
+                                    <h3 class="info-heading">Phone Number</h3>
+                                    <p class="info-text">
+                                        <a href="tel:+1234567890" class="info-link">(123) 456-7890</a>
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="info-content">
+                                    <h3 class="info-heading">Email Address</h3>
+                                    <p class="info-text">
+                                        <a href="mailto:info@buildpro.com" class="info-link">info@buildpro.com</a>
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="info-content">
+                                    <h3 class="info-heading">Business Hours</h3>
+                                    <p class="info-text">
+                                        Monday - Friday: 8:00 AM - 6:00 PM<br>
+                                        Saturday: 9:00 AM - 4:00 PM<br>
+                                        Sunday: Closed
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="emergency-contact">
+                            <h3 class="emergency-title">Emergency Services</h3>
+                            <p class="emergency-text">Need urgent construction services? Call our emergency hotline:</p>
+                            <a href="tel:+1234567899" class="emergency-phone">(123) 456-7899</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="map-section">
+            <div class="container">
+                <h2 class="section-title">Find Our Office</h2>
+                <div class="map-container">
+                    <!-- Google Maps Placeholder -->
+                    <div class="map-placeholder">
+                        <div class="map-content">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>BuildPro Construction</h3>
+                            <p>123 Construction Avenue<br>Building City, State 12345</p>
+                            <a href="https://maps.google.com/?q=123+Construction+Avenue,+Building+City,+State+12345" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Get Directions</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Alternative: Actual Google Maps Embed -->
+                    <!-- 
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.1234567890123!2d-74.0059413!3d40.7127753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQyJzQ2LjAiTiA3NMKwMDAnMjEuNCJX!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus" 
+                        class="map-iframe"
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="BuildPro Construction Office Location">
+                    </iframe>
+                    -->
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3 class="faq-question">How long does a typical construction project take?</h3>
+                        <p class="faq-answer">Project timelines vary depending on size and complexity. Residential projects typically take 3-8 months, while commercial projects can range from 6-18 months. We provide detailed timelines during the planning phase.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3 class="faq-question">Do you provide free estimates?</h3>
+                        <p class="faq-answer">Yes, we offer free, no-obligation estimates for all projects. Our team will visit your site, discuss your requirements, and provide a detailed quote within 48 hours.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3 class="faq-question">Are you licensed and insured?</h3>
+                        <p class="faq-answer">Absolutely. BuildPro Construction is fully licensed, bonded, and insured. We carry comprehensive liability insurance and workers' compensation coverage for your protection.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3 class="faq-question">What areas do you serve?</h3>
+                        <p class="faq-answer">We serve the greater metropolitan area and surrounding regions within a 50-mile radius of our office. Contact us to confirm if your location is within our service area.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">BuildPro Construction</h3>
+                    <p class="footer-description">Reliable construction solutions with quality craftsmanship and professional expertise.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="simple-about.html">About Us</a></li>
+                        <li><a href="simple-services.html">Services</a></li>
+                        <li><a href="simple-projects.html">Projects</a></li>
+                        <li><a href="simple-contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                        <p><i class="fas fa-envelope"></i> info@buildpro.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Construction Ave, City, State 12345</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 BuildPro Construction. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="simple-script.js"></script>
+</body>
+</html>
